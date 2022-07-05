@@ -36,7 +36,8 @@ Burnをクリックすると、WiFiの設定を聞いてきます。最初に調
 
 ![スクリーンショット 2022-07-05 224148](https://user-images.githubusercontent.com/4969482/177342660-be8a2667-492e-4274-8fa1-7a384e45410d.png)
 
-すると、書き込みが始まります。書き込みが成功すると、Burn Successfullyが出ます
+すると、書き込みが始まります。書き込みが成功すると、Burn Successfullyが出ます。右下の赤いCloseを押して書き込み終了です。ここで、失敗したら上に戻って、115200でやり直してみましょう。
 
 ![スクリーンショット 2022-07-05 225142](https://user-images.githubusercontent.com/4969482/177343795-9955cf4f-3231-49a2-9c15-b9a31cf3c97b.png)
+
 
