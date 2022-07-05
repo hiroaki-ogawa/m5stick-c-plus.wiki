@@ -20,8 +20,19 @@ UIFlowの画面が出ていると思うので、プログラムを動かして�
 では実行してみましょう。画面右下の Run　ボタンを押します
 ![スクリーンショット 2022-07-06 083231](https://user-images.githubusercontent.com/4969482/177433593-68f65526-c1fd-4927-a2d2-e0308c04089e.png)
 
-するとM5SticC PlusのLEDが３秒光り
+するとM5SticC PlusのLEDが３秒光りました！
 ![IMG_6977](https://user-images.githubusercontent.com/4969482/177433801-f3dc2ca1-01bc-49dd-9876-915fc6c28035.jpeg)
-ました！
 
+## 本体だけで動作
+
+さて、いまの状態だと作ったプログラムは UIFlowのサイト (flow.m5stack.com)がないと動作しません。
+
+ここではプログラムをM5SticC Plus本体内に転送して、本体のスイッチを入れると自動的にプログラムが走り出すようにします。
+画面右下のDownloadをクリックすると、ダウンロードが成功すると右上にメッセージが一瞬出ます。
+
+![スクリーンショット 2022-07-06 083231](https://user-images.githubusercontent.com/4969482/177435002-d1ea4ee4-89e2-45b9-92fa-910284dddfe0.png)
+
+本体をUSBケーブルから外し、スイッチを押すと
+
+![IMG_6979](https://user-images.githubusercontent.com/4969482/177435349-30adc81a-1808-4430-9b0b-3c8c84f0553b.jpeg)![IMG_6980](https://user-images.githubusercontent.com/4969482/177435362-77186653-1b47-42a8-8f4b-97afa0accf77.jpeg)
 
