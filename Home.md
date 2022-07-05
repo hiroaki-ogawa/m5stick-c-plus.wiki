@@ -1,6 +1,8 @@
 # 世界一簡単なM5StickCPlusの設定（にしたい）
 
-UI Flowの公式設定ページ（https://docs.m5stack.com/en/quick_start/m5stickc_plus/uiflow）にそって説明します。
+UI Flowの公式設定ページ
+https://docs.m5stack.com/en/quick_start/m5stickc_plus/uiflow
+にそって説明します。
 
 
 ## 最初の設定
