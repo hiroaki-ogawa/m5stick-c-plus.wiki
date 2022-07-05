@@ -40,7 +40,19 @@ https://ftdichip.com/drivers/vcp-drivers/
 
 <img src="https://user-images.githubusercontent.com/4969482/177320305-98c6050c-e886-47a5-8770-b67a32b63504.png" width="50%" />
 
-デバイスマネージャーは以下のような感じ
+デバイスマネージャーは以下のような感じ。繋いだM5SticC Plusは「他のデバイス」に「USB Serial Port」として見えている。
 
-<img src="https://user-images.githubusercontent.com/4969482/177320923-3218f321-e878-4f06-aefc-24be110274ae.png" width="50%" />
+![スクリーンショット 2022-07-05 211457](https://user-images.githubusercontent.com/4969482/177325009-0aac5435-62c9-46a9-9388-b445f913961a.png)
+
+この「USB Serial Port」を右クリックして、メニューから「ドライバの更新」を選択。
+
+![スクリーンショット 2022-07-05 211710](https://user-images.githubusercontent.com/4969482/177325454-27dff7e0-7dff-4f85-b31c-9e64bbd6d177.png)
+
+出てきたメニューから「コンピュータを参照してドライバを検索」を選ぶ。すると、以下のようなウインドウが出てくるので、さっきダウンロードして展開したフォルダを指定
+
+![スクリーンショット 2022-07-05 211904](https://user-images.githubusercontent.com/4969482/177325730-b3091dc1-e52a-4557-a214-768369f739a6.png)
+
+「次へ」を選択して、うまくいくと「ドライバーが正常に更新されました」画面が出てくる
+
+![スクリーンショット 2022-07-05 212039](https://user-images.githubusercontent.com/4969482/177326060-39b3593d-2b46-4759-9b84-9c9a15a4a90a.png)
 
