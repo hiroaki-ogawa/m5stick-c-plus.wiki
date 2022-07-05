@@ -11,6 +11,7 @@ https://zenn.dev/kenken82/articles/d8537fde03e90e
 
 ## 最初の設定
 
+* [（その１）ドライバーのインストール](01-install-driver)
 ### Windowsにドライバーをインストールする
 このリンク
 https://ftdichip.com/drivers/vcp-drivers/
