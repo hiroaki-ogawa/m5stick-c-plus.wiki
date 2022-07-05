@@ -29,3 +29,18 @@ https://ftdichip.com/drivers/vcp-drivers/
 
 <img src="https://user-images.githubusercontent.com/4969482/177317776-bf3caaa1-5b2c-493a-8d67-77a056e33581.png" width="50%" />
 
+ここで、M5StickC PlusをPCに接続。最初からはいってる３Dの傾き表示のデモ画面が出る。
+
+つづいて、Woindowsのメニュー画面から、コントールるパネルを開く
+
+<img src="https://user-images.githubusercontent.com/4969482/177319814-80a8a810-d642-4180-809a-1bfbe914e862.png" width="50%" />
+<img src="https://user-images.githubusercontent.com/4969482/177320031-9dc66352-7245-460a-acbc-f0a17ac4a8d5.png" width="50%" />
+
+開いたら、右上の検索ボックスに「デバイス」といれて、表示されたデバイスマネージャを開く
+
+<img src="https://user-images.githubusercontent.com/4969482/177320305-98c6050c-e886-47a5-8770-b67a32b63504.png" width="50%" />
+
+デバイスマネージャーは以下のような感じ
+
+<img src="https://user-images.githubusercontent.com/4969482/177320923-3218f321-e878-4f06-aefc-24be110274ae.png" width="50%" />
+
