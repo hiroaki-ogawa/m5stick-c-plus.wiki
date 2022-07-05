@@ -7,9 +7,9 @@ https://docs.m5stack.com/en/quick_start/m5stickc_plus/uiflow
 
 ## 最初の設定
 
-* [（その１）ドライバーのインストール](01-install-driver)
-* [（その２）UI Flowのインストール](02-install-uiflow)
-* [（その３）UI Flowで遊ぶ](03-play-with-uiflow)
+* （その１）[ドライバーのインストール](01-install-driver)
+* （その２）[UIFlowのインストール](02-install-uiflow)
+* （その３）[UIFlowで遊ぶ](03-play-with-uiflow)
 ## メモ
 
 分かりやすい設定記事
