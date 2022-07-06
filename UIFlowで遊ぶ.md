@@ -51,6 +51,12 @@ UIFlowの画面が出ていると思うので、プログラムを動かして�
 M5BurnerのConfiguration (前にも使いましたよね！）を選択します
 ![スクリーンショット 2022-07-06 090141](https://user-images.githubusercontent.com/4969482/177436208-d768a8ee-3de2-46ad-be2f-9812d8dfc266.jpeg)
 
-ここでStart ModeをInternet Modeに変更して、Save をクリックします
+ここでStart ModeをInternet Modeに変更して、Save をクリックします。クリック後「XXXXはデフォルトで良いか？」みたいな質問が出ることがあります、OKと答えておけば大丈夫です。
 ![スクリーンショット 2022-07-06 090128](https://user-images.githubusercontent.com/4969482/177436243-f2af5266-85f9-47f1-b400-846b1e6ebc50.jpeg)
-、
+
+書き込みに成功すると、Successfully と表示がでます。
+
+![image](https://user-images.githubusercontent.com/4969482/177436531-fbbc06ad-7d7c-4e74-9c4a-64783ae52ed5.png)
+
+これでUI Flowで好きなプログラムをつくって、Runでテストを繰り返すことができます。満足なものができたら Download して本体だけで試すことも出来るようになりました。
+お疲れ様でした！
