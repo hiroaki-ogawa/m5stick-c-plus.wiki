@@ -15,6 +15,7 @@ UIFlowの画面が出ていると思うので、プログラムを動かして�
 ![スクリーンショット 2022-07-06 082754](https://user-images.githubusercontent.com/4969482/177433418-819913f2-ddee-4359-94fd-2b026842554c.png)
 
 最後にLEDを消します。LEDメニューからLED OFFを置きます
+
 ![スクリーンショット 2022-07-06 082941](https://user-images.githubusercontent.com/4969482/177433356-6f29d38f-18e0-459b-bd5b-48d027f6d911.png)
 
 では実行してみましょう。画面右下の Run　ボタンを押します
@@ -32,7 +33,24 @@ UIFlowの画面が出ていると思うので、プログラムを動かして�
 
 ![スクリーンショット 2022-07-06 083231](https://user-images.githubusercontent.com/4969482/177435002-d1ea4ee4-89e2-45b9-92fa-910284dddfe0.png)
 
-本体をUSBケーブルから外し、スイッチを押すと
+本体をUSBケーブルから外し、スイッチを押すとLEDが光ります！
 
-![IMG_6979](https://user-images.githubusercontent.com/4969482/177435349-30adc81a-1808-4430-9b0b-3c8c84f0553b.jpeg)![IMG_6980](https://user-images.githubusercontent.com/4969482/177435362-77186653-1b47-42a8-8f4b-97afa0accf77.jpeg)
+![IMG_6979](https://user-images.githubusercontent.com/4969482/177435349-30adc81a-1808-4430-9b0b-3c8c84f0553b.jpeg)
 
+![IMG_6980](https://user-images.githubusercontent.com/4969482/177435362-77186653-1b47-42a8-8f4b-97afa0accf77.jpeg)
+
+## 再びプログラムするには
+
+一旦本体にプログラムをダウンロードすると、UIFlowで再びプログラム＆Runができなくなります。
+
+プログラムを変更するためには、M5 Burner で設定を変更します。
+
+まず、再びM5SticC PlusをUSBケーブルにつなぎ
+![IMG_6981](https://user-images.githubusercontent.com/4969482/177436039-654c60ee-f9e9-4328-80a0-a64ff83e356a.jpeg)
+
+M5BurnerのConfiguration (前にも使いましたよね！）を選択します
+![スクリーンショット 2022-07-06 090141](https://user-images.githubusercontent.com/4969482/177436208-d768a8ee-3de2-46ad-be2f-9812d8dfc266.jpeg)
+
+ここでStart ModeをInternet Modeに変更して、Save をクリックします
+![スクリーンショット 2022-07-06 090128](https://user-images.githubusercontent.com/4969482/177436243-f2af5266-85f9-47f1-b400-846b1e6ebc50.jpeg)
+、
