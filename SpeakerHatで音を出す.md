@@ -2,6 +2,15 @@ M5Stickに取り付けたSpeaker Hatで音を出してみましょう。
 
 [詳しく書かれたサイト](https://yamaccu.github.io/tils/20220310-M5stickc-playwav)があるので、基本的にこの手順をなぞります。
 
+スピーカーを取り付ける
+---------------------
+
+電源ボタンを3秒以上長押しして電源を切ります
+
+スピーカーを差し込み
+
+電源ボタンを1秒おします
+
 UIFlowの変更
 -----------
 実は今まで使っていたUIFlow のバージョンではSpeaker Hatで音をだすことができません。
@@ -61,4 +70,37 @@ Managerではwavを選択してAdd WAVをクリック
 
 音を鳴らす
 ---------
+以下のプログラムで音がなります。もし音声ファイルを変更した場合は、ohayo.wav の部分の変更をお忘れなく。
 
+![image](https://user-images.githubusercontent.com/4969482/179352346-c5ca7592-4b09-4efa-8a22-8f0bf62266b3.png)
+
+コード部分は以下の通り
+```
+from machine import I2S
+from wav import wave
+```
+
+```
+wav = wave.open('res/ohayo.wav')
+i2s = I2S(mode=I2S.MODE_MASTER | I2S.MODE_TX | I2S.MODE_DAC_BUILT_IN)
+i2s.set_dac_mode(i2s.DAC_RIGHT_EN)
+i2s.sample_rate(wav.getframerate())
+i2s.bits(wav.getsampwidth() * 8)
+i2s.nchannels(wav.getnchannels())
+i2s.volume(100)
+while True:
+    data = wav.readframes(256)
+    if len(data) > 0:
+        i2s.write(data)
+    else:
+        wav.close()
+        i2s.deinit()
+        break
+```
+
+python は行の先頭の字下げの余白の幅が正しくないと動作しません。字下げまで含めてコピーして使ってください。
+
+これで画面下のRunボタンを押して　Successっぽいメッセージが出たら本体の「M5」と書かれている大きなボタンを押してみましょう。
+うまく行けば画面が緑になり、音声が聞こえるはずです。
+
+![image](https://user-images.githubusercontent.com/4969482/179352423-950af93e-56f9-4a7c-9d69-2c4850e0067f.png)
