@@ -24,6 +24,8 @@ wavファイルのアップロード
 
 まずはご自分のパソコンへダウンロードしてください。なお、この音声は以下のサイトで作成しました。OpenJtalkという古い音声合成を使っています。音質はいまいちですが手軽でライセンスフリーなのがいいですね。
 
+[note.cman.jp](https://note.cman.jp/other/voice/)
+
 M5StickC PlusへのアップロードもUI Flow経由で行います。ただし、M5StickC Plus用のUI Flowではアップロード出来るファイルサイズが50キロバイトに制限されているので、M5Stack用のUI Flowを使います。右上隅のメニューから設定を選択して、
 
 ![image](https://user-images.githubusercontent.com/4969482/179351251-8142b25b-9a45-408b-a124-6b27ba894b66.png)
@@ -45,10 +47,18 @@ Managerではwavを選択してAdd WAVをクリック
 ※好きな音楽ファイルを設定できますが、wav形式であること、サイズは100キロバイト以下である必要があります。
 
 ![image](https://user-images.githubusercontent.com/4969482/179351417-4ccf66bd-e36b-4744-a473-15f2c720f3aa.png)
+![image](https://user-images.githubusercontent.com/4969482/179351968-96a57af1-121d-416e-a2b4-71a57150bb06.png)
 
-https://note.cman.jp/other/voice/
+ファイルのダウンロードが終わったら、キャンセルで元の画面に戻ります
 
-参考にしてるサイトによれば
+![image](https://user-images.githubusercontent.com/4969482/179351992-b42d87e4-5d38-4942-8c31-50a8f64fb875.png)
 
-https://github.com/hiroaki-ogawa/m5stick-c-plus/blob/main/ohayo.wav
-https://note.cman.jp/other/voice/
+再び設定でM5StickC Plusに戻します
+
+![image](https://user-images.githubusercontent.com/4969482/179352017-2fd2f3d8-410d-4c1a-bf76-39ae8e41b323.png)
+
+![image](https://user-images.githubusercontent.com/4969482/179352034-f93aabb6-42d8-4862-8667-b0d67da6231e.png)
+
+音を鳴らす
+---------
+
